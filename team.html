@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Collective — Team Devyron Talent Infrastructure</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        corporate: {
+                            navy: '#0A2540',    /* Deep Executive Navy */
+                            blue: '#635BFF',    /* Premium Tech Accent */
+                            slate: '#4F5B66',   /* High-End Subtext Gray */
+                            lightBg: '#F8F9FA', /* Clean Canvas White */
+                            border: '#E3E8EE'   /* Micro-Border Gray */
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards'
+                    },
+                    keyframes: {
+                        fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+                        slideUp: { '0%': { opacity: '0', transform: 'translateY(20px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-corporate-navy antialiased font-sans overflow-x-hidden">
+
+    <header class="w-full bg-white/90 backdrop-blur-md border-b border-corporate-border sticky top-0 z-50 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3 group cursor-pointer" onclick="window.location.href='index.html'">
+                <div class="w-4 h-4 bg-corporate-blue rounded-sm transition-transform group-hover:rotate-45 duration-300"></div>
+                <span class="text-xl font-bold tracking-tight text-corporate-navy">TEAM DEVYRON</span>
+            </div>
+            
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold tracking-wide">
+                <a href="index.html" class="text-corporate-slate hover:text-corporate-navy transition-colors duration-200">Overview</a>
+                <a href="vision.html" class="text-corporate-slate hover:text-corporate-navy transition-colors duration-200">Mission & Vision</a>
+                <a href="team.html" class="text-corporate-blue border-b-2 border-corporate-blue pb-1">Our Team</a>
+            </nav>
+
+            <div class="hidden md:block">
+                <a href="corporate.html" class="bg-corporate-navy hover:bg-corporate-blue text-white font-medium text-sm px-6 py-3 rounded-lg shadow-md transition-all">
+                    Corporate Briefing
+                </a>
+            </div>
+
+            <button onclick="toggleMobileMenu()" class="block md:hidden text-corporate-navy p-2 focus:outline-none" aria-label="Toggle Menu">
+                <svg id="menuIcon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobileMenu" class="hidden border-b border-corporate-border bg-white w-full absolute top-20 left-0 px-6 py-4 flex flex-col space-y-4 font-semibold text-sm shadow-inner z-50">
+            <a href="index.html" class="text-corporate-slate hover:text-corporate-navy py-1">Overview</a>
+            <a href="vision.html" class="text-corporate-slate hover:text-corporate-navy py-1">Mission & Vision</a>
+            <a href="team.html" class="text-corporate-blue py-1">Our Team</a>
+            <a href="corporate.html" class="bg-corporate-navy text-white text-center py-3 rounded-lg font-medium">Corporate Briefing</a>
+        </div>
+    </header>
+
+    <main class="opacity-0 animate-fade-in">
+        
+        <section class="w-full border-b border-corporate-border bg-gradient-to-b from-corporate-lightBg via-white to-white">
+            <div class="max-w-5xl mx-auto px-6 py-16 md:py-24 text-center space-y-4 transform animate-slide-up opacity-0" style="animation-delay: 0.1s;">
+                <span class="text-corporate-blue font-bold tracking-wider text-xs uppercase bg-blue-50 px-3 py-1 rounded-md inline-block border border-blue-100">
+                    Personnel Directory
+                </span>
+                <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-corporate-navy">
+                    Core Collective Competency Map
+                </h1>
+                <p class="text-base md:text-lg text-corporate-slate font-normal max-w-2xl mx-auto">
+                    A comprehensive, granular review of our six-member professional engineering group. We align strict data architectures with refined interactive user spaces to drive decentralized product delivery.
+                </p>
+            </div>
+        </section>
+
+        <section class="w-full bg-corporate-navy text-white py-12 border-b border-slate-800">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="space-y-1">
+                    <p class="text-3xl md:text-4xl font-extrabold text-corporate-blue">06</p>
+                    <p class="text-xs font-mono tracking-wider uppercase text-gray-400">Core Operators</p>
+                </div>
+                <div class="space-y-1">
+                    <p class="text-3xl md:text-4xl font-extrabold text-corporate-blue">100%</p>
+                    <p class="text-xs font-mono tracking-wider uppercase text-gray-400">In-House Execution</p>
+                </div>
+                <div class="space-y-1">
+                    <p class="text-3xl md:text-4xl font-extrabold text-corporate-blue">15+</p>
+                    <p class="text-xs font-mono tracking-wider uppercase text-gray-400">Tech Stack Integrations</p>
+                </div>
+                <div class="space-y-1">
+                    <p class="text-3xl md:text-4xl font-extrabold text-corporate-blue">Ready</p>
+                    <p class="text-xs font-mono tracking-wider uppercase text-gray-400">Enterprise Deployment</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6 py-16 md:py-24">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="bg-white border border-corporate-border rounded-xl p-8 flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-corporate-blue/40 transition-all duration-300">
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-between">
+                            <div class="w-14 h-14 bg-blue-900 text-white rounded-xl flex items-center justify-center font-bold text-xl tracking-wide shadow-sm">EM</div>
+                            <span class="text-[10px] font-mono font-bold bg-blue-50 text-corporate-blue px-2.5 py-1 rounded-md border border-blue-100">ENGINEERING DIRECTIVE</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-corporate-navy">Ebenezer</h3>
+                            <p class="text-xs font-mono font-bold text-corporate-blue uppercase tracking-wider mt-1">Software Engineer</p>
+                        </div>
+                        
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Operational Focus</h4>
+                            <p class="text-xs text-corporate-slate leading-relaxed">
+                                Manages core application mechanics, technical logic layers, and backend performance architectures. Orchestrates structural data validation strategies and processes core product routines.
+                            </p>
+                        </div>
+
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Primary Deliverable</h4>
+                            <p class="text-xs text-corporate-slate font-medium">System execution architectures, microservice blueprints, runtime optimizations.</p>
+                        </div>
+
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Technical Stack Alignment</h4>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">Python</span>
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">Core Logic</span>
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">Data Architectures</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-5 border-t border-corporate-border flex items-center justify-between">
+                        <a href="#" class="text-xs font-bold text-corporate-blue hover:underline">View Portfolio Node &rarr;</a>
+                        <div class="flex space-x-4 text-corporate-slate">
+                            <a href="#" class="hover:text-corporate-navy transition-colors duration-200" aria-label="Ebenezer GitHub"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+                            <a href="#" class="hover:text-corporate-navy transition-colors duration-200" aria-label="Ebenezer LinkedIn"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-corporate-border rounded-xl p-8 flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-corporate-blue/40 transition-all duration-300">
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-between">
+                            <div class="w-14 h-14 bg-blue-100 text-corporate-blue rounded-xl flex items-center justify-center font-bold text-xl tracking-wide shadow-sm">KM</div>
+                            <span class="text-[10px] font-mono font-bold bg-blue-50 text-corporate-blue px-2.5 py-1 rounded-md border border-blue-100">INTERFACE SCHEMATICS</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-corporate-navy">Kahlid</h3>
+                            <p class="text-xs font-mono font-bold text-corporate-blue uppercase tracking-wider mt-1">UI/UX Designer</p>
+                        </div>
+                        
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Operational Focus</h4>
+                            <p class="text-xs text-corporate-slate leading-relaxed">
+                                Formulates intricate visual user flows, premium asset design systems, and advanced micro-interaction layouts. Evaluates system aesthetic variables across design layouts.
+                            </p>
+                        </div>
+
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Primary Deliverable</h4>
+                            <p class="text-xs text-corporate-slate font-medium">High-fidelity interface prototypes, comprehensive UI kits, visual maps.</p>
+                        </div>
+
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Technical Stack Alignment</h4>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">Figma</span>
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">UI/UX Systems</span>
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">Asset Spec Maps</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-5 border-t border-corporate-border flex items-center justify-between">
+                        <a href="#" class="text-xs font-bold text-corporate-blue hover:underline">View Portfolio Node &rarr;</a>
+                        <div class="flex space-x-4 text-corporate-slate">
+                            <a href="#" class="hover:text-corporate-navy transition-colors duration-200" aria-label="Kahlid GitHub"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+                            <a href="#" class="hover:text-corporate-navy transition-colors duration-200" aria-label="Kahlid LinkedIn"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-corporate-border rounded-xl p-8 flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-corporate-blue/40 transition-all duration-300">
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-between">
+                            <div class="w-14 h-14 bg-indigo-50 text-indigo-600 rounded-xl flex items-center justify-center font-bold text-xl tracking-wide shadow-sm">AM</div>
+                            <span class="text-[10px] font-mono font-bold bg-indigo-50 text-indigo-600 px-2.5 py-1 rounded-md border border-indigo-100">DATA & COMPUTE SERVICE</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-corporate-navy">Alex</h3>
+                            <p class="text-xs font-mono font-bold text-indigo-600 uppercase tracking-wider mt-1">Backend Developer</p>
+                        </div>
+                        
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Operational Focus</h4>
+                            <p class="text-xs text-corporate-slate leading-relaxed">
+                                Architects backend runtime pipelines, secure API routing service maps, and database integration endpoints. Specializes in computational stability patterns and structural data handling.
+                            </p>
+                        </div>
+
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Primary Deliverable</h4>
+                            <p class="text-xs text-corporate-slate font-medium">Relational database schemas, restful query layers, processing services.</p>
+                        </div>
+
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Technical Stack Alignment</h4>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">Python Backend</span>
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">API Maps</span>
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">Database Ops</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-5 border-t border-corporate-border flex items-center justify-between">
+                        <a href="#" class="text-xs font-bold text-corporate-blue hover:underline">View Portfolio Node &rarr;</a>
+                        <div class="flex space-x-4 text-corporate-slate">
+                            <a href="#" class="hover:text-corporate-navy transition-colors duration-200" aria-label="Alex GitHub"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+                            <a href="#" class="hover:text-corporate-navy transition-colors duration-200" aria-label="Alex LinkedIn"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-corporate-border rounded-xl p-8 flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-corporate-blue/40 transition-all duration-300">
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-between">
+                            <div class="w-14 h-14 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center font-bold text-xl tracking-wide shadow-sm">BF</div>
+                            <span class="text-[10px] font-mono font-bold bg-purple-50 text-purple-600 px-2.5 py-1 rounded-md border border-purple-100">PRODUCT STRATEGY</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-corporate-navy">Bolu</h3>
+                            <p class="text-xs font-mono font-bold text-purple-600 uppercase tracking-wider mt-1">Product Designer & Strategist</p>
+                        </div>
+                        
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Operational Focus</h4>
+                            <p class="text-xs text-corporate-slate leading-relaxed">
+                                Formulates interactive prototype systems, maps operational logic pathways, and refines market strategies. Audits product lifecycle structures to secure technical alignment.
+                            </p>
+                        </div>
+
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Primary Deliverable</h4>
+                            <p class="text-xs text-corporate-slate font-medium">UX mapping blueprints, competitive framework analysis, structural strategy logs.</p>
+                        </div>
+
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Technical Stack Alignment</h4>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">Figma Mapping</span>
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">UX Strategy</span>
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">Wireframe Logic</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-5 border-t border-corporate-border flex items-center justify-between">
+                        <a href="#" class="text-xs font-bold text-corporate-blue hover:underline">View Portfolio Node &rarr;</a>
+                        <div class="flex space-x-4 text-corporate-slate">
+                            <a href="#" class="hover:text-corporate-navy transition-colors duration-200" aria-label="Bolu GitHub"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+                            <a href="#" class="hover:text-corporate-navy transition-colors duration-200" aria-label="Bolu LinkedIn"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-corporate-border rounded-xl p-8 flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-corporate-blue/40 transition-all duration-300">
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-between">
+                            <div class="w-14 h-14 bg-pink-100 text-pink-600 rounded-xl flex items-center justify-center font-bold text-xl tracking-wide shadow-sm">JF</div>
+                            <span class="text-[10px] font-mono font-bold bg-pink-50 text-pink-600 px-2.5 py-1 rounded-md border border-pink-100">CLIENT VISUAL ENGINE</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-corporate-navy">Janet</h3>
+                            <p class="text-xs font-mono font-bold text-pink-600 uppercase tracking-wider mt-1">Frontend Developer</p>
+                        </div>
+                        
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Operational Focus</h4>
+                            <p class="text-xs text-corporate-slate leading-relaxed">
+                                Translates digital wireframes and product designs into functional, responsive workspace interfaces. Optimizes script performance metrics and keeps structural presentation layers uniform.
+                            </p>
+                        </div>
+
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Primary Deliverable</h4>
+                            <p class="text-xs text-corporate-slate font-medium">Semantic web structures, responsive presentation spaces, browser runtime utilities.</p>
+                        </div>
+
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Technical Stack Alignment</h4>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">HTML5</span>
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">Tailwind CSS</span>
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-5 border-t border-corporate-border flex items-center justify-between">
+                        <a href="#" class="text-xs font-bold text-corporate-blue hover:underline">View Portfolio Node &rarr;</a>
+                        <div class="flex space-x-4 text-corporate-slate">
+                            <a href="#" class="hover:text-corporate-navy transition-colors duration-200" aria-label="Janet GitHub"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+                            <a href="#" class="hover:text-corporate-navy transition-colors duration-200" aria-label="Janet LinkedIn"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-corporate-border rounded-xl p-8 flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-corporate-blue/40 transition-all duration-300">
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-between">
+                            <div class="w-14 h-14 bg-amber-100 text-amber-700 rounded-xl flex items-center justify-center font-bold text-xl tracking-wide shadow-sm">RF</div>
+                            <span class="text-[10px] font-mono font-bold bg-amber-50 text-amber-700 px-2.5 py-1 rounded-md border border-amber-100">OPERATIONAL LOGISTICS</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-corporate-navy">Richardis</h3>
+                            <p class="text-xs font-mono font-bold text-amber-700 uppercase tracking-wider mt-1">Project Operations Lead</p>
+                        </div>
+                        
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Operational Focus</h4>
+                            <p class="text-xs text-corporate-slate leading-relaxed">
+                                Directs team development sprint targets, maps delivery roadmaps, handles tracking, and coordinates team operations pipelines. Standardizes sprint metrics to ensure constant uptime.
+                            </p>
+                        </div>
+
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Primary Deliverable</h4>
+                            <p class="text-xs text-corporate-slate font-medium">Sprint execution matrix logs, operational delivery reports, release parameters.</p>
+                        </div>
+
+                        <div class="space-y-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-corporate-navy">Technical Stack Alignment</h4>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">Operations</span>
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">Sprint Roadmap</span>
+                                <span class="text-[10px] font-mono font-medium bg-corporate-lightBg text-corporate-slate px-2.5 py-1 rounded border border-corporate-border">System Logistics</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-5 border-t border-corporate-border flex items-center justify-between">
+                        <a href="#" class="text-xs font-bold text-corporate-blue hover:underline">View Operational Roadmap &rarr;</a>
+                        <div class="flex space-x-4 text-corporate-slate">
+                            <a href="#" class="hover:text-corporate-navy transition-colors duration-200" aria-label="Richardis GitHub"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+                            <a href="#" class="hover:text-corporate-navy transition-colors duration-200" aria-label="Richardis LinkedIn"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="w-full bg-corporate-lightBg border-t border-b border-corporate-border py-16 md:py-24">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="max-w-3xl space-y-4 mb-16">
+                    <span class="text-corporate-blue font-mono text-xs uppercase font-bold tracking-wider">Operational Pipeline</span>
+                    <h2 class="text-3xl font-extrabold text-corporate-navy tracking-tight">How the Collective Synchronizes</h2>
+                    <p class="text-sm text-corporate-slate leading-relaxed">We remove friction points between pure aesthetic systems and heavy programming arrays. Our internal blueprint aligns roles seamlessly to ensure error-free deliveries.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white border border-corporate-border p-8 rounded-xl space-y-4 shadow-sm">
+                        <div class="w-10 h-10 bg-blue-50 text-corporate-blue flex items-center justify-center rounded-lg font-mono font-bold text-sm">01</div>
+                        <h4 class="font-bold text-corporate-navy text-lg">Architectural Blueprinting</h4>
+                        <p class="text-xs text-corporate-slate leading-relaxed">Design and strategy operators lay out micro-interaction frames, data requirements, and asset maps before any code block is initialized.</p>
+                    </div>
+                    <div class="bg-white border border-corporate-border p-8 rounded-xl space-y-4 shadow-sm">
+                        <div class="w-10 h-10 bg-indigo-50 text-indigo-600 flex items-center justify-center rounded-lg font-mono font-bold text-sm">02</div>
+                        <h4 class="font-bold text-corporate-navy text-lg">Parallel Development</h4>
+                        <p class="text-xs text-corporate-slate leading-relaxed">Frontend presentation files and backend computational API services are developed simultaneously alongside verified schema sets.</p>
+                    </div>
+                    <div class="bg-white border border-corporate-border p-8 rounded-xl space-y-4 shadow-sm">
+                        <div class="w-10 h-10 bg-purple-50 text-purple-600 flex items-center justify-center rounded-lg font-mono font-bold text-sm">03</div>
+                        <h4 class="font-bold text-corporate-navy text-lg">Sprint Clearance</h4>
+                        <p class="text-xs text-corporate-slate leading-relaxed">Project operations leads systematically run cross-browser, optimization, and deployment checks prior to server releases.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6 py-16 md:py-24 text-center">
+            <div class="bg-corporate-navy text-white rounded-2xl p-8 md:p-16 space-y-6 max-w-5xl mx-auto shadow-xl relative overflow-hidden">
+                <div class="absolute -right-16 -top-16 w-44 h-44 bg-corporate-blue/10 rounded-full blur-2xl"></div>
+                <div class="absolute -left-16 -bottom-16 w-44 h-44 bg-corporate-blue/10 rounded-full blur-2xl"></div>
+                
+                <div class="max-w-2xl mx-auto space-y-4">
+                    <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Deploy Your Project Infrastructure</h2>
+                    <p class="text-sm md:text-base text-gray-300 font-normal leading-relaxed">
+                        Ready to lease our specialized team configuration for your next product ecosystem? Let's initialize a dedicated architecture mapping strategy.
+                    </p>
+                </div>
+                <div class="pt-4">
+                    <a href="corporate.html" class="bg-corporate-blue hover:bg-blue-600 text-white font-semibold text-sm px-8 py-4 rounded-lg inline-block shadow-lg transition-all duration-300 transform hover:-translate-y-0.5">
+                        Initiate Corporate Briefing
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-corporate-border py-12 text-sm text-corporate-slate font-medium">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 TEAM DEVYRON. All corporate assets reserved.</p>
+            <p class="text-corporate-blue font-mono text-xs">COLLECTIVE IDENTITIES VERIFIED.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const icon = document.getElementById('menuIcon');
+            
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>';
+            } else {
+                menu.classList.add('hidden');
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>';
+            }
+        }
+    </script>
+</body>
+</html>

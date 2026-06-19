@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate Briefing — Team Devyron Technical Manifesto</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        corporate: {
+                            navy: '#0A2540',    /* Deep Executive Navy */
+                            blue: '#635BFF',    /* Premium Tech Accent */
+                            slate: '#4F5B66',   /* High-End Subtext Gray */
+                            lightBg: '#F8F9FA', /* Clean Canvas White */
+                            border: '#E3E8EE'   /* Micro-Border Gray */
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards'
+                    },
+                    keyframes: {
+                        fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+                        slideUp: { '0%': { opacity: '0', transform: 'translateY(20px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-corporate-navy antialiased font-sans overflow-x-hidden">
+
+    <header class="w-full bg-white/90 backdrop-blur-md border-b border-corporate-border sticky top-0 z-50 shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+        <div class="flex items-center space-x-3 group cursor-pointer" onclick="window.location.href='index.html'">
+            <div class="w-4 h-4 bg-corporate-blue rounded-sm transition-transform group-hover:rotate-45 duration-300"></div>
+            <span class="text-xl font-bold tracking-tight text-corporate-navy">TEAM DEVYRON</span>
+        </div>
+        
+        <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold tracking-wide">
+            <a href="index.html" class="text-corporate-slate hover:text-corporate-navy transition-colors duration-200">Overview</a>
+            <a href="vision.html" class="text-corporate-slate hover:text-corporate-navy transition-colors duration-200">Mission & Vision</a>
+            <a href="team.html" class="text-corporate-slate hover:text-corporate-navy transition-colors duration-200">Our Team</a>
+        </nav>
+
+        <div class="hidden md:block">
+            <a href="corporate.html" class="bg-corporate-navy hover:bg-corporate-blue text-white font-medium text-sm px-6 py-3 rounded-lg transition-all duration-300 shadow-md">
+                Corporate Briefing
+            </a>
+        </div>
+
+        <button onclick="toggleMobileMenu()" class="block md:hidden text-corporate-navy p-2 focus:outline-none" aria-label="Toggle Menu">
+            <svg id="menuIcon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+        </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden border-b border-corporate-border bg-white w-full absolute top-20 left-0 px-6 py-4 flex flex-col space-y-4 font-semibold text-sm shadow-inner z-50">
+        <a href="index.html" class="text-corporate-slate hover:text-corporate-navy py-1">Overview</a>
+        <a href="vision.html" class="text-corporate-slate hover:text-corporate-navy py-1">Mission & Vision</a>
+        <a href="team.html" class="text-corporate-slate hover:text-corporate-navy py-1">Our Team</a>
+        <a href="corporate.html" class="bg-corporate-navy text-white text-center py-3 rounded-lg font-medium">Corporate Briefing</a>
+    </div>
+</header>
+
+    <main class="opacity-0 animate-fade-in">
+        
+        <section class="w-full border-b border-corporate-border bg-gradient-to-b from-corporate-lightBg via-white to-white">
+            <div class="max-w-4xl mx-auto px-6 py-16 md:py-24 text-center space-y-6 transform animate-slide-up opacity-0" style="animation-delay: 0.1s;">
+                <span class="text-corporate-blue font-bold tracking-wider text-xs uppercase bg-blue-50 px-3 py-1 rounded-md inline-block border border-blue-100">
+                    Operational Blueprint
+                </span>
+                <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-corporate-navy leading-tight">
+                    Corporate Briefing & Strategic Vectors
+                </h1>
+                <p class="text-base md:text-lg text-corporate-slate font-normal max-w-2xl mx-auto leading-relaxed">
+                    An executive map detailing how Team Devyron coordinates architectural logic, high-fidelity interface systems, and secure application pipelines to drive scalable digital infrastructure.
+                </p>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6 py-16 md:py-24 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <span class="text-xs font-mono font-bold tracking-widest text-corporate-blue uppercase">01 / Architectural Core</span>
+                <h2 class="text-3xl font-extrabold text-corporate-navy tracking-tight">Our System Mandates</h2>
+                <p class="text-sm text-corporate-slate leading-relaxed">
+                    We eliminate the typical friction points between pure interface aesthetics and complex back-end operations. Our team structure guarantees that high-value platform blueprints are executed with total technical stability.
+                </p>
+                <div class="space-y-4 pt-2">
+                    <div class="flex items-start space-x-3">
+                        <div class="w-5 h-5 bg-blue-50 border border-blue-200 text-corporate-blue rounded-full flex items-center justify-center text-xs font-bold mt-0.5">&checkmark;</div>
+                        <p class="text-xs text-corporate-slate leading-relaxed"><strong class="text-corporate-navy">Resilient Programming Systems:</strong> Engineering crisp, optimized computational backend pipelines to handle structured user parameters safely.</p>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <div class="w-5 h-5 bg-blue-50 border border-blue-200 text-corporate-blue rounded-full flex items-center justify-center text-xs font-bold mt-0.5">&checkmark;checkmark;</div>
+                        <p class="text-xs text-corporate-slate leading-relaxed"><strong class="text-corporate-navy">Interface Integrity:</strong> Translating deep technical models into clear, pixel-perfect layouts across any client screen orientation.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-corporate-lightBg border border-corporate-border rounded-2xl p-8 space-y-6">
+                <h3 class="text-lg font-bold text-corporate-navy tracking-tight">Performance Thresholds</h3>
+                <blockquote class="border-l-4 border-corporate-blue pl-4 italic text-xs text-corporate-slate leading-relaxed">
+                    "Our objective is to deliver completely custom digital asset hubs that elevate independent business tools into highly competitive international standards."
+                </blockquote>
+                <div class="grid grid-cols-2 gap-4 pt-4 border-t border-corporate-border">
+                    <div>
+                        <p class="text-xs font-bold text-corporate-navy">Execution Targets</p>
+                        <p class="text-xl font-extrabold text-corporate-blue">High Performance</p>
+                    </div>
+                    <div>
+                        <p class="text-xs font-bold text-corporate-navy">System Layouts</p>
+                        <p class="text-xl font-extrabold text-corporate-blue">Pixel Verified</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="w-full bg-corporate-lightBg border-t border-b border-corporate-border py-16 md:py-24">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="max-w-2xl space-y-3 mb-12">
+                    <span class="text-xs font-mono font-bold tracking-widest text-corporate-blue uppercase">02 / Competency Matrix</span>
+                    <h2 class="text-3xl font-extrabold text-corporate-navy tracking-tight">Ecosystem Architecture Layers</h2>
+                    <p class="text-sm text-corporate-slate leading-relaxed">A breakdown of our specialized engineering departments and alignment across key development vectors.</p>
+                </div>
+
+                <div class="bg-white border border-corporate-border rounded-xl overflow-hidden shadow-sm">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-corporate-navy text-white text-xs font-mono tracking-wider uppercase">
+                                    <th class="p-5">Functional Division</th>
+                                    <th class="p-5">Strategic Execution Area</th>
+                                    <th class="p-5">Primary Tooling Alignment</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-corporate-border text-xs text-corporate-slate font-medium">
+                                <tr class="hover:bg-corporate-lightBg/50 transition-colors">
+                                    <td class="p-5 font-bold text-corporate-navy">Interface Schematics</td>
+                                    <td class="p-5">User map rendering, complete visual interactive kits, asset specifications, and workflow layouts.</td>
+                                    <td class="p-5"><span class="bg-corporate-lightBg px-2 py-1 rounded text-corporate-navy font-mono border border-corporate-border">Figma</span></td>
+                                </tr>
+                                <tr class="hover:bg-corporate-lightBg/50 transition-colors">
+                                    <td class="p-5 font-bold text-corporate-navy">Presentation Frameworks</td>
+                                    <td class="p-5">Semantic interface files, highly responsive styles, custom UI component setups, and loop controllers.</td>
+                                    <td class="p-5"><span class="bg-corporate-lightBg px-2 py-1 rounded text-corporate-navy font-mono border border-corporate-border">HTML5 / Tailwind CSS / JavaScript</span></td>
+                                </tr>
+                                <tr class="hover:bg-corporate-lightBg/50 transition-colors">
+                                    <td class="p-5 font-bold text-corporate-navy">Computational Analytics</td>
+                                    <td class="p-5">Core functional parameters, logical server paths, routing models, and validation routines.</td>
+                                    <td class="p-5"><span class="bg-corporate-lightBg px-2 py-1 rounded text-corporate-navy font-mono border border-corporate-border">Python / Core Logic</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-3xl mx-auto px-6 py-16 md:py-24 space-y-12">
+            <div class="text-center space-y-3">
+                <span class="text-xs font-mono font-bold tracking-widest text-corporate-blue uppercase">03 / Project Intake Portal</span>
+                <h2 class="text-3xl font-extrabold text-corporate-navy tracking-tight">Initialize Technical Briefing</h2>
+                <p class="text-sm text-corporate-slate leading-relaxed">Provide your product scope variables below to register your structural parameters with our operations group.</p>
+            </div>
+
+            <form class="space-y-6 bg-white border border-corporate-border p-8 rounded-xl shadow-sm" onsubmit="event.preventDefault(); alert('Briefing successfully logged. Team Devyron has initialized your proposal sequence.');">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="space-y-2">
+                        <label class="block text-xs font-mono font-bold uppercase text-corporate-navy" for="officerName">Corporate Officer Name</label>
+                        <input class="w-full bg-corporate-lightBg border border-corporate-border rounded-lg p-3 text-xs focus:outline-none focus:border-corporate-blue transition-colors" type="text" id="officerName" placeholder="e.g. John Doe" required>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="block text-xs font-mono font-bold uppercase text-corporate-navy" for="secureEmail">Secure Business Email</label>
+                        <input class="w-full bg-corporate-lightBg border border-corporate-border rounded-lg p-3 text-xs focus:outline-none focus:border-corporate-blue transition-colors" type="email" id="secureEmail" placeholder="e.g. lead@enterprise.com" required>
+                    </div>
+                </div>
+
+                <div class="space-y-2">
+                    <label class="block text-xs font-mono font-bold uppercase text-corporate-navy" for="architectureType">Target Platform Architecture</label>
+                    <select class="w-full bg-corporate-lightBg border border-corporate-border rounded-lg p-3 text-xs focus:outline-none focus:border-corporate-blue transition-colors" id="architectureType">
+                        <option>E-Commerce Solution Systems</option>
+                        <option>Localized Real Estate Platform Mapping</option>
+                        <option>Custom Strategic Business Hub</option>
+                        <option>Decentralized Logistics Management Interface</option>
+                    </select>
+                </div>
+
+                <div class="space-y-2">
+                    <label class="block text-xs font-mono font-bold uppercase text-corporate-navy" for="scopeOverview">Project Scope & Feature Array Overview</label>
+                    <textarea class="w-full bg-corporate-lightBg border border-corporate-border rounded-lg p-3 text-xs h-32 focus:outline-none focus:border-corporate-blue transition-colors resize-none" id="scopeOverview" placeholder="Outline specific logic parameters, target audiences, and primary delivery milestones..." required></textarea>
+                </div>
+
+                <button class="w-full bg-corporate-navy hover:bg-corporate-blue text-white font-semibold text-xs tracking-wider uppercase p-4 rounded-lg transition-colors shadow-md" type="submit">
+                    Transmit Technical Briefing Vector
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-corporate-border py-12 text-sm text-corporate-slate font-medium">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 TEAM DEVYRON. All corporate assets reserved.</p>
+            <p class="text-corporate-blue font-mono text-xs">COLLECTIVE IDENTITIES VERIFIED.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const icon = document.getElementById('menuIcon');
+            
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>';
+            } else {
+                menu.classList.add('hidden');
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>';
+            }
+        }
+    </script>
+</body>
+</html>

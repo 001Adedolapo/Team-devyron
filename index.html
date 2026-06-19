@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Devyron — Premium Technical Collective</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        corporate: {
+                            navy: '#0A2540',    /* Deep Executive Navy */
+                            blue: '#635BFF',    /* Premium Tech Accent */
+                            slate: '#4F5B66',   /* High-End Subtext Gray */
+                            lightBg: '#F8F9FA', /* Clean Canvas White */
+                            border: '#E3E8EE'   /* Micro-Border Gray */
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards'
+                    },
+                    keyframes: {
+                        fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+                        slideUp: { '0%': { opacity: '0', transform: 'translateY(20px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } }
+                    }
+                }
+            }
+        }
+
+        function toggleMobileMenu() {
+        const menu = document.getElementById('mobileMenu');
+        const icon = document.getElementById('menuIcon');
+        
+        if (menu.classList.contains('hidden')) {
+            // Open the menu and change icon to 'X'
+            menu.classList.remove('hidden');
+            icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>';
+        } else {
+            // Close the menu and change icon back to hamburger lines
+            menu.classList.add('hidden');
+            icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>';
+        }
+    }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scroll-bar-width: none; }
+        
+        /* Smooth fade transition for the top slideshow */
+        .slide-image {
+            transition: opacity 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="bg-white text-corporate-navy antialiased font-sans overflow-x-hidden">
+
+    <header class="w-full bg-white/90 backdrop-blur-md border-b border-corporate-border sticky top-0 z-50 shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+        <div class="flex items-center space-x-3 group cursor-pointer" onclick="window.location.href='index.html'">
+            <div class="w-4 h-4 bg-corporate-blue rounded-sm transition-transform group-hover:rotate-45 duration-300"></div>
+            <span class="text-xl font-bold tracking-tight text-corporate-navy">TEAM DEVYRON</span>
+        </div>
+        
+        <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold tracking-wide">
+            <a href="index.html" class="text-corporate-slate hover:text-corporate-navy transition-colors duration-200">Overview</a>
+            <a href="vision.html" class="text-corporate-slate hover:text-corporate-navy transition-colors duration-200">Mission & Vision</a>
+            <a href="team.html" class="text-corporate-slate hover:text-corporate-navy transition-colors duration-200">Our Team</a>
+        </nav>
+
+        <div class="hidden md:block">
+            <a href="corporate.html" class="bg-corporate-navy hover:bg-corporate-blue text-white font-medium text-sm px-6 py-3 rounded-lg transition-all duration-300 shadow-md">
+                Corporate Briefing
+            </a>
+        </div>
+
+        <button onclick="toggleMobileMenu()" class="block md:hidden text-corporate-navy p-2 focus:outline-none" aria-label="Toggle Menu">
+            <svg id="menuIcon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+        </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden border-b border-corporate-border bg-white w-full absolute top-20 left-0 px-6 py-4 flex flex-col space-y-4 font-semibold text-sm shadow-inner z-50">
+        <a href="index.html" class="text-corporate-slate hover:text-corporate-navy py-1">Overview</a>
+        <a href="vision.html" class="text-corporate-slate hover:text-corporate-navy py-1">Mission & Vision</a>
+        <a href="team.html" class="text-corporate-slate hover:text-corporate-navy py-1">Our Team</a>
+        <a href="corporate.html" class="bg-corporate-navy text-white text-center py-3 rounded-lg font-medium">Corporate Briefing</a>
+    </div>
+</header>
+
+    <main class="opacity-0 animate-fade-in">
+        
+        <section class="w-full border-b border-corporate-border bg-gradient-to-b from-corporate-lightBg via-white to-white">
+            <div class="max-w-7xl mx-auto px-6 py-12 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-6 space-y-6 transform animate-slide-up opacity-0" style="animation-delay: 0.2s;">
+                    <span class="text-corporate-blue font-bold tracking-wider text-xs uppercase bg-blue-50 px-3 py-1 rounded-md inline-block border border-blue-100">
+                        Enterprise Talent Infrastructure
+                    </span>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-corporate-navy leading-tight">
+                        Establishing Tech Freelancers. <span class="text-corporate-blue">Engineering Global Opportunities.</span>
+                    </h1>
+                    <p class="text-lg text-corporate-slate font-normal leading-relaxed max-w-xl">
+                        Team Devyron operates as a professional technical collective. Through our flagship ecosystem, <strong>GigBridge</strong>, we build the underlying architecture that secures, verifies, and launches independent software practitioners into high-value global operations.
+                    </p>
+                    <div class="pt-4 flex flex-wrap gap-4">
+                        <a href="#gigbridge" class="bg-corporate-blue hover:bg-blue-700 text-white font-semibold text-sm px-8 py-4 rounded-lg transition-all duration-300 shadow-lg shadow-blue-600/20 transform hover:-translate-y-1">
+                            Explore GigBridge Solution
+                        </a>
+                        <a href="corporate.html" class="bg-white hover:bg-corporate-lightBg text-corporate-navy font-semibold text-sm px-8 py-4 rounded-lg transition-all duration-200 border border-corporate-border shadow-sm">
+                            Our Strategic Roadmap
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-6 transform animate-slide-up opacity-0" style="animation-delay: 0.4s;">
+                    <div class="w-full h-[450px] md:h-[550px] bg-slate-950 border border-corporate-border rounded-2xl shadow-xl relative overflow-hidden flex flex-col justify-between">
+                        
+                        <div class="relative w-full flex-1 overflow-hidden">
+
+                            <div id="heroSlide-0" class="slide-image absolute inset-0 opacity-100 flex flex-col justify-between text-center text-white">
+                                <div class="w-full flex-1 relative bg-slate-950">
+                                    <img src="path-to-your-group-photo.jpg" alt="Team Devyron Group" class="absolute inset-0 w-full h-full object-contain object-top">
+                                </div>
+                                <div class="relative z-10 p-5 bg-slate-900/95 border-t border-white/10 space-y-1">
+                                    <span class="text-[9px] font-mono font-bold tracking-widest text-corporate-blue bg-white/10 px-2 py-0.5 rounded-md uppercase inline-block">Slide 1 // Master Asset</span>
+                                    <h3 class="text-lg font-extrabold tracking-tight">[ TEAM DEVYRON GROUP PICTURE ]</h3>
+                                    <p class="text-xs text-gray-400 max-w-sm mx-auto font-light">
+                                        The entire 6-member engineering collective captured inside the active core dev lab environment.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div id="heroSlide-1" class="slide-image absolute inset-0 opacity-0 flex flex-col justify-between text-center text-white">
+                                <div class="w-full flex-1 relative bg-slate-950">
+                                    <img src="Ebenezer.png" alt="Ebenezer" class="absolute inset-0 w-full h-full object-contain object-top">
+                                </div>
+                                <div class="relative z-10 p-5 bg-slate-900/95 border-t border-white/10 space-y-1">
+                                    <h3 class="text-lg font-bold">Ebenezer</h3>
+                                    <p class="text-xs font-mono tracking-widest text-corporate-blue uppercase font-bold">Software Engineer</p>
+                                    <p class="text-[11px] text-gray-400 max-w-xs mx-auto font-mono">CORE SYSTEM DATA / LOGIC LAYER LOGS</p>
+                                </div>
+                            </div>
+
+                            <div id="heroSlide-2" class="slide-image absolute inset-0 opacity-0 flex flex-col justify-between text-center text-white">
+                                <div class="w-full flex-1 relative bg-slate-950">
+                                    <img src="path-to-kahlid-photo.jpg" alt="Kahlid" class="absolute inset-0 w-full h-full object-contain object-top">
+                                </div>
+                                <div class="relative z-10 p-5 bg-slate-900/95 border-t border-white/10 space-y-1">
+                                    <h3 class="text-lg font-bold">Kahlid</h3>
+                                    <p class="text-xs font-mono tracking-widest text-blue-400 uppercase font-bold">UI/UX Designer</p>
+                                    <p class="text-[11px] text-gray-400 max-w-xs mx-auto font-mono">VISUAL INTERFACE ARCHITECTURE / FIGMA SYSTEM MAPS</p>
+                                </div>
+                            </div>
+
+                            <div id="heroSlide-3" class="slide-image absolute inset-0 opacity-0 flex flex-col justify-between text-center text-white">
+                                <div class="w-full flex-1 relative bg-slate-950">
+                                    <img src="path-to-alex-photo.jpg" alt="Alex" class="absolute inset-0 w-full h-full object-contain object-top">
+                                </div>
+                                <div class="relative z-10 p-5 bg-slate-900/95 border-t border-white/10 space-y-1">
+                                    <h3 class="text-lg font-bold">Alex</h3>
+                                    <p class="text-xs font-mono tracking-widest text-indigo-400 uppercase font-bold">Backend Developer</p>
+                                    <p class="text-[11px] text-gray-400 max-w-xs mx-auto font-mono">RUNTIME RUNBOOKS / PYTHON BACKEND ENDPOINTS</p>
+                                </div>
+                            </div>
+
+                            <div id="heroSlide-4" class="slide-image absolute inset-0 opacity-0 flex flex-col justify-between text-center text-white">
+                                <div class="w-full flex-1 relative bg-slate-950">
+                                    <img src="path-to-bolu-photo.jpg" alt="Bolu" class="absolute inset-0 w-full h-full object-contain object-top">
+                                </div>
+                                <div class="relative z-10 p-5 bg-slate-900/95 border-t border-white/10 space-y-1">
+                                    <h3 class="text-lg font-bold">Bolu</h3>
+                                    <p class="text-xs font-mono tracking-widest text-purple-400 uppercase font-bold">Product Designer & Strategist</p>
+                                    <p class="text-[11px] text-gray-400 max-w-xs mx-auto font-mono">UX PIPELINES / STRUCTURAL USER EXPERIENCES</p>
+                                </div>
+                            </div>
+
+                            <div id="heroSlide-5" class="slide-image absolute inset-0 opacity-0 flex flex-col justify-between text-center text-white">
+                                <div class="w-full flex-1 relative bg-slate-950">
+                                    <img src="path-to-janet-photo.jpg" alt="Janet" class="absolute inset-0 w-full h-full object-contain object-top">
+                                </div>
+                                <div class="relative z-10 p-5 bg-slate-900/95 border-t border-white/10 space-y-1">
+                                    <h3 class="text-lg font-bold">Janet</h3>
+                                    <p class="text-xs font-mono tracking-widest text-pink-400 uppercase font-bold">Frontend Developer</p>
+                                    <p class="text-[11px] text-gray-400 max-w-xs mx-auto font-mono">SEMANTIC APPLICATION WORKSPACES / CLIENT MARKUP</p>
+                                </div>
+                            </div>
+
+                            <div id="heroSlide-6" class="slide-image absolute inset-0 opacity-0 flex flex-col justify-between text-center text-white">
+                                <div class="w-full flex-1 relative bg-slate-950">
+                                    <img src="path-to-richardis-photo.jpg" alt="Richardis" class="absolute inset-0 w-full h-full object-contain object-top">
+                                </div>
+                                <div class="relative z-10 p-5 bg-slate-900/95 border-t border-white/10 space-y-1">
+                                    <h3 class="text-lg font-bold">Richardis</h3>
+                                    <p class="text-xs font-mono tracking-widest text-amber-400 uppercase font-bold">Project Operations Lead</p>
+                                    <p class="text-[11px] text-gray-400 max-w-xs mx-auto font-mono">DELIVERY TIMELINES / CORE SYSTEM MILESTONES</p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="w-full bg-slate-900 py-4 flex justify-center space-x-2.5 border-t border-white/5 z-20">
+                            <button id="dot-0" onclick="goToSlide(0)" class="w-2 h-2 rounded-full bg-white transition-all duration-300 cursor-pointer focus:outline-none" aria-label="Go to slide 1"></button>
+                            <button id="dot-1" onclick="goToSlide(1)" class="w-2 h-2 rounded-full bg-white/40 transition-all duration-300 cursor-pointer focus:outline-none" aria-label="Go to slide 2"></button>
+                            <button id="dot-2" onclick="goToSlide(2)" class="w-2 h-2 rounded-full bg-white/40 transition-all duration-300 cursor-pointer focus:outline-none" aria-label="Go to slide 3"></button>
+                            <button id="dot-3" onclick="goToSlide(3)" class="w-2 h-2 rounded-full bg-white/40 transition-all duration-300 cursor-pointer focus:outline-none" aria-label="Go to slide 4"></button>
+                            <button id="dot-4" onclick="goToSlide(4)" class="w-2 h-2 rounded-full bg-white/40 transition-all duration-300 cursor-pointer focus:outline-none" aria-label="Go to slide 5"></button>
+                            <button id="dot-5" onclick="goToSlide(5)" class="w-2 h-2 rounded-full bg-white/40 transition-all duration-300 cursor-pointer focus:outline-none" aria-label="Go to slide 6"></button>
+                            <button id="dot-6" onclick="goToSlide(6)" class="w-2 h-2 rounded-full bg-white/40 transition-all duration-300 cursor-pointer focus:outline-none" aria-label="Go to slide 7"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="w-full bg-corporate-navy py-12 text-white border-b border-corporate-border">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="space-y-1">
+                    <div class="text-3xl md:text-4xl font-extrabold text-corporate-blue">06</div>
+                    <div class="text-xs uppercase tracking-widest text-corporate-slate font-mono">Core Specialists</div>
+                </div>
+                <div class="space-y-1">
+                    <div class="text-3xl md:text-4xl font-extrabold text-corporate-blue">100%</div>
+                    <div class="text-xs uppercase tracking-widest text-corporate-slate font-mono">Vetted Identity</div>
+                </div>
+                <div class="space-y-1">
+                    <div class="text-3xl md:text-4xl font-extrabold text-corporate-blue">Python</div>
+                    <div class="text-xs uppercase tracking-widest text-corporate-slate font-mono">Backend Baseline</div>
+                </div>
+                <div class="space-y-1">
+                    <div class="text-3xl md:text-4xl font-extrabold text-corporate-blue">Global</div>
+                    <div class="text-xs uppercase tracking-widest text-corporate-slate font-mono">Target Logistics</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gigbridge" class="max-w-7xl mx-auto px-6 py-24 border-b border-corporate-border">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <div class="lg:col-span-4 space-y-4">
+                    <span class="text-corporate-blue font-bold tracking-wider text-xs uppercase block">Market Resolution</span>
+                    <h2 class="text-3xl font-extrabold text-corporate-navy tracking-tight">The Informative Analysis</h2>
+                    <p class="text-base text-corporate-slate leading-relaxed">
+                        A transparent review of structural industry blockers and how our built solution engineering acts as a direct technical response.
+                    </p>
+                </div>
+                
+                <div class="lg:col-span-8 space-y-8">
+                    <div class="p-8 bg-corporate-lightBg border border-corporate-border rounded-xl space-y-3 shadow-sm hover:shadow transition-all duration-300">
+                        <div class="text-xs font-mono font-bold text-red-600 uppercase tracking-widest">Market Inefficiency // The Gap</div>
+                        <h3 class="text-xl font-bold text-corporate-navy">The Freelancer Identity Deficit</h3>
+                        <p class="text-sm text-corporate-slate leading-relaxed">
+                            Highly capable freelance engineers, designers, and systems architects struggle to capture sustainable direct contracts because they are lost in mass generic job networks. This leads to hidden portfolios, volatile billings, and enterprise friction.
+                        </p>
+                    </div>
+
+                    <div class="p-8 bg-blue-50/50 border border-corporate-blue/20 rounded-xl space-y-3 shadow-sm hover:shadow transition-all duration-300">
+                        <div class="text-xs font-mono font-bold text-corporate-blue uppercase tracking-widest">Technological Intervention // GigBridge</div>
+                        <h3 class="text-xl font-bold text-corporate-navy">The Programmatic Trust Engine</h3>
+                        <p class="text-sm text-corporate-slate leading-relaxed">
+                            Our proprietary solution, <strong>GigBridge</strong>, provides specialized tech independent contractors with immutable, verified professional identities, clean portfolio mapping, and an enterprise pipeline. It ensures that talent is immediately discoverable, vetted, and deployed smoothly.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6 py-24 border-b border-corporate-border">
+            <div class="text-center space-y-3 mb-16">
+                <span class="text-corporate-blue font-bold tracking-wider text-xs uppercase block">System Frameworks</span>
+                <h2 class="text-3xl font-extrabold text-corporate-navy tracking-tight">Collective Tech Stack Alignment</h2>
+                <p class="text-corporate-slate max-w-xl mx-auto text-sm">
+                    Our workspace utilizes standard structural layers to ensure fluid application design-to-deployment parameters.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-6">
+                <div class="border border-corporate-border p-6 rounded-xl text-center hover:border-corporate-blue/40 transition-colors">
+                    <div class="font-extrabold text-lg text-corporate-navy">HTML5</div>
+                    <div class="text-[11px] font-mono tracking-wider text-corporate-slate uppercase mt-1">Structure</div>
+                </div>
+                <div class="border border-corporate-border p-6 rounded-xl text-center hover:border-corporate-blue/40 transition-colors">
+                    <div class="font-extrabold text-lg text-corporate-navy">Tailwind CSS</div>
+                    <div class="text-[11px] font-mono tracking-wider text-corporate-slate uppercase mt-1">Interface Styling</div>
+                </div>
+                <div class="border border-corporate-border p-6 rounded-xl text-center hover:border-corporate-blue/40 transition-colors">
+                    <div class="font-extrabold text-lg text-corporate-navy">JavaScript</div>
+                    <div class="text-[11px] font-mono tracking-wider text-corporate-slate uppercase mt-1">DOM Logic</div>
+                </div>
+                <div class="border border-corporate-border p-6 rounded-xl text-center hover:border-corporate-blue/40 transition-colors">
+                    <div class="font-extrabold text-lg text-corporate-navy">Figma</div>
+                    <div class="text-[11px] font-mono tracking-wider text-corporate-slate uppercase mt-1">UX Prototyping</div>
+                </div>
+                <div class="border border-corporate-border p-6 rounded-xl text-center hover:border-corporate-blue/40 transition-colors">
+                    <div class="font-extrabold text-lg text-corporate-navy">Python</div>
+                    <div class="text-[11px] font-mono tracking-wider text-corporate-slate uppercase mt-1">Core System Layer</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-corporate-lightBg py-24 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                    <div class="space-y-3">
+                        <span class="text-corporate-blue font-bold tracking-wider text-xs uppercase block">The Collective Engine</span>
+                        <h2 class="text-3xl font-extrabold text-corporate-navy tracking-tight">Meet the Team</h2>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <button onclick="scrollSlider('left')" class="p-3 bg-white border border-corporate-border rounded-lg text-corporate-navy hover:bg-corporate-navy hover:text-white transition-all duration-300 shadow-sm active:scale-95">
+                            &larr;
+                        </button>
+                        <button onclick="scrollSlider('right')" class="p-3 bg-white border border-corporate-border rounded-lg text-corporate-navy hover:bg-corporate-navy hover:text-white transition-all duration-300 shadow-sm active:scale-95">
+                            &rarr;
+                        </button>
+                    </div>
+                </div>
+
+                <div id="memberSlider" class="flex gap-6 overflow-x-auto no-scrollbar scroll-smooth snap-x snap-mandatory pb-6">
+                    
+                    <div class="min-w-[310px] md:min-w-[380px] bg-white border border-corporate-border rounded-xl p-8 snap-start flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-corporate-blue/40 transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="space-y-6">
+                            <div class="w-14 h-14 bg-blue-900 text-white rounded-xl flex items-center justify-center font-bold text-xl shadow-sm tracking-wide">EM</div>
+                            <div>
+                                <h3 class="text-xl font-bold text-corporate-navy">Ebenezer</h3>
+                                <p class="text-xs font-mono font-bold text-corporate-blue uppercase tracking-wider mt-1">Software Engineer</p>
+                            </div>
+                            <p class="text-sm text-corporate-slate leading-relaxed">
+                                Manages core application mechanics, technical logic layers, and backend performance architectures. Drives strict automation code patterns, script styling, and high-efficiency database rules.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-corporate-border flex flex-wrap gap-1.5">
+                            <span class="text-[10px] font-mono font-semibold bg-gray-100 text-corporate-slate px-2.5 py-1 rounded">Python</span>
+                            <span class="text-[10px] font-mono font-semibold bg-gray-100 text-corporate-slate px-2.5 py-1 rounded">Core Logic</span>
+                            <span class="text-[10px] font-mono font-semibold bg-gray-100 text-corporate-slate px-2.5 py-1 rounded">Architecture</span>
+                        </div>
+                    </div>
+
+                    <div class="min-w-[310px] md:min-w-[380px] bg-white border border-corporate-border rounded-xl p-8 snap-start flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-corporate-blue/40 transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="space-y-6">
+                            <div class="w-14 h-14 bg-blue-100 text-corporate-blue rounded-xl flex items-center justify-center font-bold text-xl shadow-sm tracking-wide">KM</div>
+                            <div>
+                                <h3 class="text-xl font-bold text-corporate-navy">Kahlid</h3>
+                                <p class="text-xs font-mono font-bold text-corporate-blue uppercase tracking-wider mt-1">UI/UX Designer</p>
+                            </div>
+                            <p class="text-sm text-corporate-slate leading-relaxed">
+                                Formulates visual user flows, premium asset design systems, and micro-interaction layouts. Translates complex platform user goals into modern, seamless digital user interfaces.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-corporate-border flex flex-wrap gap-1.5">
+                            <span class="text-[10px] font-mono font-semibold bg-blue-50 text-corporate-blue px-2.5 py-1 rounded">Figma</span>
+                            <span class="text-[10px] font-mono font-semibold bg-blue-50 text-corporate-blue px-2.5 py-1 rounded">UI Design</span>
+                            <span class="text-[10px] font-mono font-semibold bg-blue-50 text-corporate-blue px-2.5 py-1 rounded">Prototyping</span>
+                        </div>
+                    </div>
+
+                    <div class="min-w-[310px] md:min-w-[380px] bg-white border border-corporate-border rounded-xl p-8 snap-start flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-corporate-blue/40 transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="space-y-6">
+                            <div class="w-14 h-14 bg-indigo-50 text-indigo-600 rounded-xl flex items-center justify-center font-bold text-xl shadow-sm tracking-wide">AM</div>
+                            <div>
+                                <h3 class="text-xl font-bold text-corporate-navy">Alex</h3>
+                                <p class="text-xs font-mono font-bold text-indigo-600 uppercase tracking-wider mt-1">Backend Developer</p>
+                            </div>
+                            <p class="text-sm text-corporate-slate leading-relaxed">
+                                Architects backend runtime pipelines, enterprise API service maps, database integrations, and data handling processes using clean Python backend systems.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-corporate-border flex flex-wrap gap-1.5">
+                            <span class="text-[10px] font-mono font-semibold bg-indigo-50 text-indigo-600 px-2.5 py-1 rounded">Python</span>
+                            <span class="text-[10px] font-mono font-semibold bg-indigo-50 text-indigo-600 px-2.5 py-1 rounded">APIs</span>
+                            <span class="text-[10px] font-mono font-semibold bg-indigo-50 text-indigo-600 px-2.5 py-1 rounded">Databases</span>
+                        </div>
+                    </div>
+
+                    <div class="min-w-[310px] md:min-w-[380px] bg-white border border-corporate-border rounded-xl p-8 snap-start flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-corporate-blue/40 transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="space-y-6">
+                            <div class="w-14 h-14 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center font-bold text-xl shadow-sm tracking-wide">BF</div>
+                            <div>
+                                <h3 class="text-xl font-bold text-corporate-navy">Bolu</h3>
+                                <p class="text-xs font-mono font-bold text-purple-600 uppercase tracking-wider mt-1">Product Designer & Strategist</p>
+                            </div>
+                            <p class="text-sm text-corporate-slate leading-relaxed">
+                                Formulates interactive prototype systems, maps operational logic pathways, and refines feature-to-market strategies for product environments.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-corporate-border flex flex-wrap gap-1.5">
+                            <span class="text-[10px] font-mono font-semibold bg-purple-50 text-purple-600 px-2.5 py-1 rounded">Figma</span>
+                            <span class="text-[10px] font-mono font-semibold bg-purple-50 text-purple-600 px-2.5 py-1 rounded">UX Strategy</span>
+                            <span class="text-[10px] font-mono font-semibold bg-purple-50 text-purple-600 px-2.5 py-1 rounded">Wireframes</span>
+                        </div>
+                    </div>
+
+                    <div class="min-w-[310px] md:min-w-[380px] bg-white border border-corporate-border rounded-xl p-8 snap-start flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-corporate-blue/40 transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="space-y-6">
+                            <div class="w-14 h-14 bg-pink-100 text-pink-600 rounded-xl flex items-center justify-center font-bold text-xl shadow-sm tracking-wide">JF</div>
+                            <div>
+                                <h3 class="text-xl font-bold text-corporate-navy">Janet</h3>
+                                <p class="text-xs font-mono font-bold text-pink-600 uppercase tracking-wider mt-1">Frontend Developer</p>
+                            </div>
+                            <p class="text-sm text-corporate-slate leading-relaxed">
+                                Translates digital wireframes and UI components into functional responsive client interfaces. Focuses on semantic web structure and lightweight performance.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-corporate-border flex flex-wrap gap-1.5">
+                            <span class="text-[10px] font-mono font-semibold bg-pink-50 text-pink-600 px-2.5 py-1 rounded">HTML5</span>
+                            <span class="text-[10px] font-mono font-semibold bg-pink-50 text-pink-600 px-2.5 py-1 rounded">Tailwind CSS</span>
+                            <span class="text-[10px] font-mono font-semibold bg-pink-50 text-pink-600 px-2.5 py-1 rounded">JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="min-w-[310px] md:min-w-[380px] bg-white border border-corporate-border rounded-xl p-8 snap-start flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-corporate-blue/40 transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="space-y-6">
+                            <div class="w-14 h-14 bg-amber-100 text-amber-700 rounded-xl flex items-center justify-center font-bold text-xl shadow-sm tracking-wide">RF</div>
+                            <div>
+                                <h3 class="text-xl font-bold text-corporate-navy">Richardis</h3>
+                                <p class="text-xs font-mono font-bold text-amber-700 uppercase tracking-wider mt-1">Project Operations Lead</p>
+                            </div>
+                            <p class="text-sm text-corporate-slate leading-relaxed">
+                                Directs team development sprint targets, maps delivery roadmaps, handles internal reporting pipelines, and ensures corporate project deadlines are met.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-corporate-border flex flex-wrap gap-1.5">
+                            <span class="text-[10px] font-mono font-semibold bg-amber-50 text-amber-700 px-2.5 py-1 rounded">Operations</span>
+                            <span class="text-[10px] font-mono font-semibold bg-amber-50 text-amber-700 px-2.5 py-1 rounded">Scrum</span>
+                            <span class="text-[10px] font-mono font-semibold bg-amber-50 text-amber-700 px-2.5 py-1 rounded">Timelines</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white border-t border-corporate-border py-12 text-sm text-corporate-slate font-medium">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 TEAM DEVYRON. All corporate assets reserved.</p>
+            <p class="text-corporate-blue font-mono text-xs">STATUS // ENTERPRISE READINESS ASSURED.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 1. Top Slideshow Controller
+        let currentSlide = 0;
+        const totalSlides = 7; // Group Photo + 6 Members
+        let slideshowInterval;
+
+        // Shared display rendering workflow for smooth transition handling
+        function renderActiveSlide(targetSlideIndex) {
+            // Hide previous active elements smoothly
+            document.getElementById(`heroSlide-${currentSlide}`).classList.remove('opacity-100');
+            document.getElementById(`heroSlide-${currentSlide}`).classList.add('opacity-0');
+            document.getElementById(`dot-${currentSlide}`).classList.remove('bg-white');
+            document.getElementById(`dot-${currentSlide}`).classList.add('bg-white/40');
+
+            // Apply global index state update
+            currentSlide = targetSlideIndex;
+
+            // Render next targeted layout elements
+            document.getElementById(`heroSlide-${currentSlide}`).classList.remove('opacity-0');
+            document.getElementById(`heroSlide-${currentSlide}`).classList.add('opacity-100');
+            document.getElementById(`dot-${currentSlide}`).classList.remove('bg-white/40');
+            document.getElementById(`dot-${currentSlide}`).classList.add('bg-white');
+        }
+
+        function autoPlaySlideshow() {
+            let nextSlide = (currentSlide + 1) % totalSlides;
+            renderActiveSlide(nextSlide);
+        }
+
+        // Direct Manual Click Interactivity for Slide Navigation Buttons
+        function goToSlide(slideIndex) {
+            // Reset core interval timer on manual user override to avoid flash jumpcut overlapping
+            clearInterval(slideshowInterval);
+            renderActiveSlide(slideIndex);
+            slideshowInterval = setInterval(autoPlaySlideshow, 4500);
+        }
+
+        // Initial launch workflow instantiation
+        slideshowInterval = setInterval(autoPlaySlideshow, 4500);
+
+        // 2. Bottom Cards Slider Controller
+        function scrollSlider(direction) {
+            const slider = document.getElementById('memberSlider');
+            const scrollAmount = 360; 
+            if (direction === 'left') {
+                slider.scrollLeft -= scrollAmount;
+            } else {
+                slider.scrollLeft += scrollAmount;
+            }
+        }
+    </script>
+</body>
+</html>

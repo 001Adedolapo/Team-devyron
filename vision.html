@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mission & Vision — Team Devyron Strategic Roadmap</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        corporate: {
+                            navy: '#0A2540',    /* Deep Executive Navy */
+                            blue: '#635BFF',    /* Premium Tech Accent */
+                            slate: '#4F5B66',   /* High-End Subtext Gray */
+                            lightBg: '#F8F9FA', /* Clean Canvas White */
+                            border: '#E3E8EE'   /* Micro-Border Gray */
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards'
+                    },
+                    keyframes: {
+                        fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+                        slideUp: { '0%': { opacity: '0', transform: 'translateY(20px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } }
+                    }
+                }
+            }
+        }
+
+        function toggleMobileMenu() {
+        const menu = document.getElementById('mobileMenu');
+        const icon = document.getElementById('menuIcon');
+        
+        if (menu.classList.contains('hidden')) {
+            // Open the menu and change icon to 'X'
+            menu.classList.remove('hidden');
+            icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>';
+        } else {
+            // Close the menu and change icon back to hamburger lines
+            menu.classList.add('hidden');
+            icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>';
+        }
+    }
+    </script>
+</head>
+<body class="bg-white text-corporate-navy antialiased font-sans overflow-x-hidden">
+
+    <header class="w-full bg-white/90 backdrop-blur-md border-b border-corporate-border sticky top-0 z-50 shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+        <div class="flex items-center space-x-3 group cursor-pointer" onclick="window.location.href='index.html'">
+            <div class="w-4 h-4 bg-corporate-blue rounded-sm transition-transform group-hover:rotate-45 duration-300"></div>
+            <span class="text-xl font-bold tracking-tight text-corporate-navy">TEAM DEVYRON</span>
+        </div>
+        
+        <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold tracking-wide">
+            <a href="index.html" class="text-corporate-slate hover:text-corporate-navy transition-colors duration-200">Overview</a>
+            <a href="vision.html" class="text-corporate-slate hover:text-corporate-navy transition-colors duration-200">Mission & Vision</a>
+            <a href="team.html" class="text-corporate-slate hover:text-corporate-navy transition-colors duration-200">Our Team</a>
+        </nav>
+
+        <div class="hidden md:block">
+            <a href="corporate.html" class="bg-corporate-navy hover:bg-corporate-blue text-white font-medium text-sm px-6 py-3 rounded-lg transition-all duration-300 shadow-md">
+                Corporate Briefing
+            </a>
+        </div>
+
+        <button onclick="toggleMobileMenu()" class="block md:hidden text-corporate-navy p-2 focus:outline-none" aria-label="Toggle Menu">
+            <svg id="menuIcon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+        </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden border-b border-corporate-border bg-white w-full absolute top-20 left-0 px-6 py-4 flex flex-col space-y-4 font-semibold text-sm shadow-inner z-50">
+        <a href="index.html" class="text-corporate-slate hover:text-corporate-navy py-1">Overview</a>
+        <a href="vision.html" class="text-corporate-slate hover:text-corporate-navy py-1">Mission & Vision</a>
+        <a href="team.html" class="text-corporate-slate hover:text-corporate-navy py-1">Our Team</a>
+        <a href="corporate.html" class="bg-corporate-navy text-white text-center py-3 rounded-lg font-medium">Corporate Briefing</a>
+    </div>
+</header>
+
+    <main class="opacity-0 animate-fade-in">
+        
+        <section class="w-full border-b border-corporate-border bg-gradient-to-b from-corporate-lightBg via-white to-white">
+            <div class="max-w-4xl mx-auto px-6 py-20 lg:py-28 text-center space-y-6 transform animate-slide-up opacity-0" style="animation-delay: 0.2s;">
+                <span class="text-corporate-blue font-bold tracking-wider text-xs uppercase bg-blue-50 px-3 py-1 rounded-md inline-block border border-blue-100">
+                    Strategic Manifesto
+                </span>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-corporate-navy leading-tight">
+                    Architecting the Future of <span class="text-corporate-blue">Independent Technical Talent.</span>
+                </h1>
+                <p class="text-lg text-corporate-slate font-normal leading-relaxed max-w-2xl mx-auto">
+                    Team Devyron structures reliable modern pipelines that align verified technical software engineering practitioners with high-value international operations.
+                </p>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6 py-20 border-b border-corporate-border">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <div class="p-10 bg-corporate-lightBg border border-corporate-border rounded-2xl space-y-5 shadow-sm hover:shadow-md transition-all duration-300">
+                    <div class="w-12 h-12 bg-blue-500/10 text-corporate-blue rounded-xl flex items-center justify-center font-mono font-bold text-lg">01</div>
+                    <h2 class="text-2xl font-extrabold text-corporate-navy tracking-tight">Our Mission</h2>
+                    <p class="text-sm text-corporate-slate leading-relaxed">
+                        To build and scale robust decentralized software ecosystems—like GigBridge—that empower autonomous engineering teams to deploy pristine backend logic, modern responsive UI workspaces, and secure operational roadmaps globally without systemic friction.
+                    </p>
+                </div>
+
+                <div class="p-10 bg-corporate-lightBg border border-corporate-border rounded-2xl space-y-5 shadow-sm hover:shadow-md transition-all duration-300">
+                    <div class="w-12 h-12 bg-indigo-500/10 text-indigo-600 rounded-xl flex items-center justify-center font-mono font-bold text-lg">02</div>
+                    <h2 class="text-2xl font-extrabold text-corporate-navy tracking-tight">Our Vision</h2>
+                    <p class="text-sm text-corporate-slate leading-relaxed">
+                        To become the definitive absolute benchmark for verified freelance digital operations. We envision an open marketplace framework where independent software practitioners are instantly cataloged, securely validated, and flawlessly matched into enterprise operations.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="max-w-5xl mx-auto px-6 py-24">
+            <div class="text-center space-y-3 mb-16">
+                <span class="text-corporate-blue font-bold tracking-wider text-xs uppercase block">Execution Phases</span>
+                <h2 class="text-3xl font-extrabold text-corporate-navy tracking-tight">The Strategic Roadmap</h2>
+                <p class="text-corporate-slate max-w-xl mx-auto text-sm">
+                    A rigorous timeline mapping out the continuous deployment updates of our core product ecosystem layers.
+                </p>
+            </div>
+
+            <div class="relative border-l border-corporate-border pl-8 space-y-12 ml-4 md:ml-12">
+                
+                <div class="relative">
+                    <div class="absolute -left-[41px] top-1.5 w-5 h-5 bg-corporate-blue border-4 border-white rounded-full shadow-sm"></div>
+                    <div class="space-y-2">
+                        <div class="text-xs font-mono font-bold text-corporate-blue uppercase tracking-widest">Phase 1 // Foundation Setup</div>
+                        <h3 class="text-xl font-bold text-corporate-navy">Ecosystem Architecture & Identity Verification</h3>
+                        <p class="text-sm text-corporate-slate leading-relaxed max-w-2xl">
+                            Consolidating our primary collective talent stack. Mapping visual UX systems across foundational design principles, defining rigid backend schemas with Python, and engineering initial client UI workspaces.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="absolute -left-[41px] top-1.5 w-5 h-5 bg-indigo-500 border-4 border-white rounded-full shadow-sm"></div>
+                    <div class="space-y-2">
+                        <div class="text-xs font-mono font-bold text-indigo-600 uppercase tracking-widest">Phase 2 // GigBridge Launch</div>
+                        <h3 class="text-xl font-bold text-corporate-navy">Programmatic Verification Pipeline</h3>
+                        <p class="text-sm text-corporate-slate leading-relaxed max-w-2xl">
+                            Deploying the automated vetting logic layer. Freelance talent profiles receive immutable identity markers alongside responsive semantic portfolio nodes, resolving the historical trust deficit in freelance procurement.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="absolute -left-[41px] top-1.5 w-5 h-5 bg-emerald-500 border-4 border-white rounded-full shadow-sm"></div>
+                    <div class="space-y-2">
+                        <div class="text-xs font-mono font-bold text-emerald-600 uppercase tracking-widest">Phase 3 // Scale & Global Integration</div>
+                        <h3 class="text-xl font-bold text-corporate-navy">Enterprise Readiness Assured</h3>
+                        <p class="text-sm text-corporate-slate leading-relaxed max-w-2xl">
+                            Expanding system processing pipelines to accommodate transnational data routing and corporate escrow protocols. Connecting verified software engineers with cross-border high-yield contracts.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-corporate-border py-12 text-sm text-corporate-slate font-medium">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 TEAM DEVYRON. All corporate assets reserved.</p>
+            <p class="text-corporate-blue font-mono text-xs">STATUS // ENTERPRISE READINESS ASSURED.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
